@@ -1,6 +1,6 @@
 import { useState } from "react";
-import Navbar from "../components/Navbar";
-import ProductList from "../components/ProductList";
+import Navbar from "../components/navbar";
+import ProductList from "../components/productlist";
 import products from "../data/products";
 
 function Home() {
@@ -32,8 +32,8 @@ function Home() {
       style={{
         display: "flex",
         flexDirection: "column",
-        minHeight: "100vh", // always full height
-        width: "100%",      // always full width
+        minHeight: "100vh", // full viewport height
+        width: "100%",
         textAlign: "center",
         fontFamily: "Arial, sans-serif",
       }}

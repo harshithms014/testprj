@@ -5,11 +5,14 @@ function ProductList({ products, addToCart, selectedProductId, setSelectedProduc
     <div
       style={{
         display: "flex",
-        flexWrap: "wrap",
+        flexWrap: products.length > 0 ? "wrap" : "nowrap",
         justifyContent: "center",
-        gap: "20px",
-        minHeight: "300px", // ensures container doesn't collapse
-        paddingBottom: "40px",
+        alignItems: products.length > 0 ? "flex-start" : "center",
+        flexGrow: 1,
+        width: "100%",
+        minHeight: "100%", // fills remaining space
+        boxSizing: "border-box",
+        padding: "20px",
       }}
     >
       {products.length === 0 ? (
@@ -31,11 +34,11 @@ function ProductList({ products, addToCart, selectedProductId, setSelectedProduc
               border: "1px solid #ccc",
               padding: "20px",
               width: "180px",
-              height: "300px",       // fixed height for alignment
+              height: "300px",
               display: "flex",
               flexDirection: "column",
-              alignItems: "center",   // center horizontally
-              justifyContent: "center", // center vertically
+              alignItems: "center",
+              justifyContent: "center",
               textAlign: "center",
               boxSizing: "border-box",
             }}

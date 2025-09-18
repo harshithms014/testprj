@@ -6,8 +6,8 @@ function Navbar({ cart }) {
   const navigate = useNavigate();
 
   const handleLogout = () => {
-    localStorage.removeItem("user");
-    navigate("/");
+    localStorage.removeItem("user"); // clear user
+    navigate("/"); // navigate to home
   };
 
   return (
@@ -22,11 +22,11 @@ function Navbar({ cart }) {
         boxSizing: "border-box",
       }}
     >
-      <h3 style={{ margin: 0 }}>🚗🏍️Ride Replica </h3>
+      <h3 style={{ margin: 0 }}>🚗🏍️Ride Replica</h3>
 
       <div>
         <span style={{ marginRight: "20px", fontWeight: "bold" }}>
-          🛒Cart: {totalItems}
+          🛒 Cart: {totalItems}
         </span>
         <button
           onClick={handleLogout}

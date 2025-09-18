@@ -22,7 +22,7 @@ function Login() {
     for (let i = 0; i < users.length; i++) {
       if (users[i].email === username && users[i].password === password) {
         matchedUser = users[i];
-        break; // stop once we find a match
+        break; 
       }
     }
 

@@ -6,8 +6,8 @@ function Navbar({ cart }) {
   const navigate = useNavigate();
 
   const handleLogout = () => {
-    localStorage.removeItem("user"); // clear user
-    navigate("/"); // navigate to home
+    localStorage.removeItem("user"); 
+    navigate("/"); 
   };
 
   return (

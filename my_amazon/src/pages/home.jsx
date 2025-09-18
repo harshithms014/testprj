@@ -32,7 +32,7 @@ function Home() {
       style={{
         display: "flex",
         flexDirection: "column",
-        minHeight: "100vh", // full viewport height
+        minHeight: "100vh", 
         width: "100%",
         textAlign: "center",
         fontFamily: "Arial, sans-serif",
@@ -41,7 +41,7 @@ function Home() {
       <Navbar cart={cart} />
 
       <div style={{ flex: 1, display: "flex", flexDirection: "column" }}>
-        {/* Search Bar */}
+        
         <div style={{ margin: "20px 0" }}>
           <input
             type="text"
@@ -52,7 +52,7 @@ function Home() {
           />
         </div>
 
-        {/* Product List */}
+       
         <ProductList
           products={filteredProducts}
           addToCart={addToCart}

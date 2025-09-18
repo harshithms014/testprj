@@ -10,7 +10,7 @@ function ProductList({ products, addToCart, selectedProductId, setSelectedProduc
         alignItems: products.length > 0 ? "flex-start" : "center",
         flexGrow: 1,
         width: "100%",
-        minHeight: "100%", // fills remaining space
+        minHeight: "100%", 
         boxSizing: "border-box",
         padding: "20px",
       }}
